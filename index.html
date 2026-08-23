@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Shravya Reddy Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+font-family:Arial, sans-serif;
+background:#f5f7ff;
+}
+
+
+/* NAVBAR */
+
+header{
+background:linear-gradient(90deg,#ff7e5f,#feb47b);
+border-radius:12px;
+padding:12px;
+}
+
+.logo-text{
+color:white;
+font-size:24px;
+font-weight:bold;
+}
+
+.nav-link{
+color:white !important;
+margin:5px;
+}
+
+.nav-link:hover{
+background:white;
+color:#ff7e5f !important;
+border-radius:6px;
+}
+
+
+/* HERO */
+
+.hero{
+background:linear-gradient(120deg,#6a11cb,#2575fc);
+color:white;
+padding:70px;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.hero h1{
+font-weight:bold;
+}
+
+
+/* PROFILE IMAGE CONTAINER */
+
+.profile-circle{
+width:260px;
+height:260px;
+border-radius:50%;
+background:linear-gradient(120deg,#6a11cb,#2575fc);
+display:flex;
+align-items:center;
+justify-content:center;
+margin:auto;
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* PROFILE IMAGE */
+
+.profile-circle img{
+width:220px;
+height:220px;
+border-radius:50%;
+object-fit:cover;
+}
+
+
+/* PROJECT CARD */
+
+.card{
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+border-radius:12px;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+
+/* SKILLS */
+
+.skills-section{
+margin-top:60px;
+}
+
+.skill-title{
+font-weight:bold;
+}
+
+.progress{
+height:18px;
+border-radius:20px;
+}
+
+
+/* CONTACT */
+
+.contact-section{
+margin-top:80px;
+}
+
+.contact-card{
+padding:30px;
+border-radius:15px;
+background:white;
+text-align:center;
+transition:0.3s;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.contact-card:hover{
+transform:scale(1.05);
+}
+
+
+/* FOOTER */
+
+footer{
+margin-top:60px;
+background:#111;
+color:white;
+text-align:center;
+padding:15px;
+border-radius:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<div class="container mt-3">
+
+<header class="d-flex justify-content-between align-items-center">
+
+<span class="logo-text">
+Shravya Reddy Portfolio
+</span>
+
+<ul class="nav">
+
+<li class="nav-item">
+<a class="nav-link" href="#">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#projects">Projects</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#skills">Skills</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+
+</ul>
+
+</header>
+
+</div>
+
+
+<!-- HERO / PROFILE -->
+
+<div class="container hero mt-4">
+
+<div class="row align-items-center">
+
+<div class="col-md-6">
+
+<h1>Hello, I'm Shravya Reddy</h1>
+
+<h4>B.Tech Student | CSE (AI & ML)</h4>
+
+<p>
+I am a passionate Computer Science Engineering student specializing in
+Artificial Intelligence and Machine Learning. I enjoy building modern,
+user-friendly web applications and exploring innovative technologies.
+</p>
+
+<p>
+My goal is to contribute to impactful technology solutions while
+continuously improving my development and problem-solving skills.
+</p>
+
+</div>
+
+<div class="col-md-6 text-center">
+
+<div class="profile-circle" style="border: 5px solid white; box-shadow: 0 0 30px rgba(300, 300, 300, 0.3);">
+<img src="photo.png-removebg-preview.png" alt="Profile Photo">
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- PROJECTS -->
+
+<div class="container mt-5" id="projects">
+
+<h2 class="text-center mb-4">
+My Projects
+</h2>
+
+<div class="row justify-content-center g-4">
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">
+Budget Tracker
+</h5>
+
+<p>
+A personal finance web application that helps users track
+income and expenses efficiently.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">
+Career Craft
+</h5>
+
+<p>
+A career guidance platform designed to help students explore
+career paths and develop relevant skills.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">
+Web Grade
+</h5>
+
+<p>
+A web-based student grading system that helps manage and track
+academic performance efficiently.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+<!-- SKILLS -->
+
+<div class="container skills-section" id="skills">
+
+<h2 class="text-center mb-4">
+My Skills
+</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<p class="skill-title">HTML</p>
+<div class="progress mb-3">
+<div class="progress-bar bg-danger" style="width:90%"></div>
+</div>
+
+<p class="skill-title">CSS</p>
+<div class="progress mb-3">
+<div class="progress-bar bg-info" style="width:85%"></div>
+</div>
+
+<p class="skill-title">Bootstrap</p>
+<div class="progress mb-3">
+<div class="progress-bar bg-primary" style="width:80%"></div>
+</div>
+
+</div>
+
+
+<div class="col-md-6">
+
+<p class="skill-title">JavaScript</p>
+<div class="progress mb-3">
+<div class="progress-bar bg-warning" style="width:70%"></div>
+</div>
+
+<p class="skill-title">Python</p>
+<div class="progress mb-3">
+<div class="progress-bar bg-success" style="width:75%"></div>
+</div>
+
+<p class="skill-title">Prompt Engineering</p>
+<div class="progress mb-3">
+<div class="progress-bar bg-dark" style="width:80%"></div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- CONTACT -->
+
+<div class="container contact-section" id="contact">
+
+<h2 class="text-center mb-4">
+Contact Me
+</h2>
+
+<div class="row justify-content-center g-4">
+
+<div class="col-md-3">
+
+<div class="contact-card">
+
+<i class="fas fa-envelope fa-2x mb-2"></i>
+
+<h5>Email</h5>
+
+<p>
+shravyareddygavva@gmail.com
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="contact-card">
+
+<i class="fab fa-linkedin fa-2x mb-2"></i>
+
+<h5>LinkedIn</h5>
+
+<a href="https://www.linkedin.com/in/shravyareddy-gavva-ab702933a/" target="_blank">
+View Profile
+</a>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="contact-card">
+
+<i class="fab fa-github fa-2x mb-2"></i>
+
+<h5>GitHub</h5>
+
+<a href="https://github.com/shravya202507" target="_blank">
+View Projects
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+©Shravya Reddy Portfolio | Built with HTML, CSS & Bootstrap
+</p>
+
+</footer>
+
+</body>
+</html>
